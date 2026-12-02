@@ -5,7 +5,7 @@
 - Họ và tên: Nguyễn Trọng Lâm
 - MSSV: 2A202603817
 - Link repo: https://github.com/NTLam108/K5-L3B-Track3-Day18-NguyenTrongLam-2A202603817-MemorySystems4Agent
-- Commit code đã chạy: [điền hash commit nộp bài, lấy bằng `git rev-parse --short HEAD` sau khi commit]. Code chạy trên nhánh `main`, ngay sau commit `fab9df1`.
+- Commit code đã chạy: `5627f7c` trên nhánh `main` (code, test và log trong `lab/results/` đều thuộc commit này).
 - Môi trường: Windows 11, Python 3.12.6, venv chỉ cài `lab/config/requirements.txt` (pytest, python-dotenv, tabulate). Không dùng API key, không gọi mạng.
 
 ```powershell
@@ -143,8 +143,8 @@ Sau khi sửa, profile cuối của cả hai dataset khớp với fact hiện h�
 | C7       |                        10/10 | recall 0/0.5/1, quality 0–5 có công thức, 6 cột                               |
 | C8       |                        10/10 | thread recall mới cho từng câu, state tạm, hai lần chạy giống nhau            |
 | C9       |                          5/5 | 4 test có assertion thật và qua mutation check, cộng 2 test thêm              |
-| C10      |                         9/10 | đủ mục; thiếu hash commit cuối (điền sau khi commit)                          |
-| **Tổng** |                   **99/100** |                                                                               |
+| C10      |                        10/10 | đủ mục, có hash commit code đã chạy                                           |
+| **Tổng** |                  **100/100** |                                                                               |
 | Bonus    | B1 +3, B2 0, B3 0 → **3/10** |                                                                               |
 
 Phần còn thiếu: extraction chưa tổng quát cho mọi cách nói; summary không giữ ý trừu tượng; chưa có live mode và decay.
