@@ -1,0 +1,36 @@
+Offline deterministic benchmark | compact threshold=600 tokens, keep=4 messages | estimator: ceil(chars/4)
+
+## Standard (10 conversation / 101 lượt / 14 câu recall)
+
+| Agent    |   Agent tokens only |   Prompt tokens processed |   Cross-session recall |   Response quality |   Memory growth (bytes) |   Compactions |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline |                2714 |                     14228 |                      0 |                  1 |                       0 |             0 |
+| Advanced |                2403 |                     20742 |                      1 |                  5 |                     344 |             0 |
+
+Advanced recall answers:
+- [conv-01] recall=1 quality=5.0 | - Tên: DũngCT - Đồ uống yêu thích: cà phê sữa đá
+- [conv-02] recall=1 quality=5.0 | - Style trả lời mong muốn: ngắn gọn, bullet, có ví dụ thực tế - Đồ uống yêu thích: cà phê sữa đá
+- [conv-02] recall=1 quality=5.0 | - Tên: DũngCT - Style trả lời mong muốn: ngắn gọn, bullet, có ví dụ thực tế
+- [conv-03] recall=1 quality=5.0 | - Nơi ở hiện tại: Huế
+- [conv-04] recall=1 quality=5.0 | - Món ăn yêu thích: mì Quảng - Thú cưng: corgi tên Bơ
+- [conv-05] recall=1 quality=5.0 | - Tên: DũngCT - Nghề nghiệp hiện tại: backend engineer - Mối quan tâm kỹ thuật: Python, AI ứng dụng, AI agent, benchmark memory
+- [conv-06] recall=1 quality=5.0 | - Nơi ở hiện tại: Huế - Nghề nghiệp hiện tại: MLOps engineer
+- [conv-06] recall=1 quality=5.0 | - Nghề nghiệp hiện tại: MLOps engineer
+- [conv-07] recall=1 quality=5.0 | - Nơi ở hiện tại: Huế - Style trả lời mong muốn: ngắn gọn, bullet, có ví dụ thực tế, so sánh trade-off, có cấu trúc
+- [conv-08] recall=1 quality=5.0 | - Đồ uống yêu thích: cà phê sữa đá - Món ăn yêu thích: mì Quảng
+- [conv-08] recall=1 quality=5.0 | - Nơi ở hiện tại: Huế - Thú cưng: corgi tên Bơ
+- [conv-09] recall=1 quality=5.0 | - Tên: DũngCT - Nghề nghiệp hiện tại: MLOps engineer - Mối quan tâm kỹ thuật: Python, AI ứng dụng, AI agent, benchmark memory
+- [conv-10] recall=1 quality=5.0 | - Tên: DũngCT - Nơi ở hiện tại: Huế - Nghề nghiệp hiện tại: MLOps engineer - Style trả lời mong muốn: ngắn gọn, bullet, có ví dụ thực tế, so sánh trade-off, có cấu trúc - Đồ uống yêu thích: cà phê sữa đá
+- [conv-10] recall=1 quality=5.0 | - Tên: DũngCT - Món ăn yêu thích: mì Quảng - Thú cưng: corgi tên Bơ
+
+## Long-Context Stress (1 conversation / 16 lượt / 3 câu recall)
+
+| Agent    |   Agent tokens only |   Prompt tokens processed |   Cross-session recall |   Response quality |   Memory growth (bytes) |   Compactions |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline |                2595 |                     21983 |                      0 |                  1 |                       0 |             0 |
+| Advanced |                2584 |                      8491 |                      1 |                  5 |                     249 |             7 |
+
+Advanced recall answers:
+- [stress-01] recall=1 quality=5.0 | - Tên: DũngCT Stress - Nơi ở hiện tại: Đà Nẵng - Nghề nghiệp hiện tại: MLOps engineer - Style trả lời mong muốn: ngắn gọn, 3 bullet, có ví dụ thực tế, so sánh trade-off, có cấu trúc
+- [stress-01] recall=1 quality=5.0 | - Nơi ở hiện tại: Đà Nẵng - Nghề nghiệp hiện tại: MLOps engineer
+- [stress-01] recall=1 quality=5.0 | - Tên: DũngCT Stress - Style trả lời mong muốn: ngắn gọn, 3 bullet, có ví dụ thực tế, so sánh trade-off, có cấu trúc
